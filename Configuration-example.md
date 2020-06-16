@@ -16,9 +16,11 @@ DISCORD_ADMIN="jxsl13#1234"
 
 DISCORD_MODERATORS="user#1234 user2#1234"
 
-# same password for all servers (if you want different pass
+# same password for all servers (if you want different passwords, 
+# you need to define one for each address separated by a space)
 ECON_ADDRESSES=localhost:9303 localhost:9304 localhost:9305 localhost:9306
 ECON_PASSWORDS="1234567890PASSWORD"
+#ECON_PASSWORDS="pwWithoutSpace1 pwWithoutSpace2 pwWithoutSpace3"
 
 
 DISCORD_MODERATOR_ROLE="Server Moderator"
