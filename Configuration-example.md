@@ -5,7 +5,7 @@ The `.env` should be located in the current folder that you are in when starting
 ./.env
 
 ./tools/./TeeworldsEconDiscordModerationBot
-.tools/.env
+./tools/.env
 ```
 
 ## .env Configuration
